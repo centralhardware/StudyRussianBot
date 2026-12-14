@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "2.5.0"
-    id("com.google.cloud.tools.jib") version "3.5.5"
+    id("com.google.cloud.tools.jib") version "3.5.6"
 }
 
 group = "me.centralhardware"
