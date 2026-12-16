@@ -7,8 +7,7 @@ group = "me.centralhardware"
 version = "1.0-SNAPSHOT"
 
 repositories {
-    mavenCentral()
-    maven("https://jitpack.io")
+    maven("https://maven.centralhardware.me/public")
 }
 
 dependencies {
