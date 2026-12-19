@@ -22,3 +22,7 @@ Words, rules and progress live in PostgreSQL.
 | `POSTGRES_USERNAME`, `POSTGRES_PASSWORD` | yes | Database credentials |
 | `CLICKHOUSE_JDBC_URL` | no | Enables update logging to ClickHouse (ktgbotapi-commons) |
 | `HEALTHCHECK_*` | no | Health-check endpoint settings (ktgbotapi-commons) |
+
+## License
+
+AGPL-3.0, see [LICENSE](LICENSE).
